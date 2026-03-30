@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# React Native - iOS
+ios/Pods/
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+*.hmap
+*.ipa
+
+# React Native - Android
+android/app/build/
+android/build/
+android/.gradle/
+*.apk
+*.keystore
+!debug.keystore
+
+# React Native misc
+.metro-health-check*
+.bundle/
+
+# Testing
+coverage/
